@@ -1,0 +1,11 @@
+# === IntelliJ IDEA ===
+.idea/
+*.iml
+
+# === VS Code ===
+.vscode/
+
+# === Other ===
+node_modules/
+coverage/
+e2e/screenshots/
